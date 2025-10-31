@@ -1,0 +1,40 @@
+{
+  "name": "zenai-twitch-irc-bot",
+  "version": "1.0.0",
+  "description": "Twitch IRC Bot for ZENAI - External IRC component that communicates with Supabase Unified Chatbot Edge Function",
+  "main": "index.ts",
+  "scripts": {
+    "start": "ts-node index.ts",
+    "dev": "nodemon --exec ts-node index.ts",
+    "build": "tsc"
+  },
+  "keywords": [
+    "twitch",
+    "irc",
+    "bot",
+    "zenai",
+    "chatbot",
+    "ai",
+    "typescript"
+  ],
+  "author": "ZENAI Team",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "tmi.js": "^1.8.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "@types/tmi.js": "^1.8.6",
+    "nodemon": "^3.1.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZennithAI/ZENAI"
+  }
+}
